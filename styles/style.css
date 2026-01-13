@@ -7,6 +7,9 @@
   font-weight: 600;
   font-style: normal;
 }
+html, body{
+    overflow-x: hidden;
+}
 
 body{
     margin: 0;
@@ -368,22 +371,23 @@ background: linear-gradient(
 /* footer section */
 
 footer{
-    margin-top: 40px, -140px;
+    margin-top: 40px;
     background-color: #01ACFD;
-    max-width: 1440px;
-    padding: 50px;
-    margin-left: -140px;
-    margin-right: -140px;
-    width: calc(100% + 280px);
-   
+    padding: 50px 0;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
 }
 
-.fotter-container{
+
+.footer-container{
+    max-width: 1440px;
+    margin: auto;
+    padding: 0 140px;
     display: grid;
     grid-template-columns: 1.5fr 1fr 1fr;
     gap: 80px;
-    align-items: flex-start;
 }
+
 
 
 
@@ -545,7 +549,7 @@ footer a img{
     border-radius: 12px;
 }
 
-.fotter-container{
+.footer-container{
     grid-template-columns: 1fr;
     
 }
