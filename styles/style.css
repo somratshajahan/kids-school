@@ -365,6 +365,87 @@ background: linear-gradient(
 
 
 
+/* footer section */
+
+footer{
+    margin-top: 40px, -140px;
+    background-color: #01ACFD;
+    max-width: 1440px;
+    padding: 50px;
+    margin-left: -140px;
+    margin-right: -140px;
+    width: calc(100% + 280px);
+   
+}
+
+.fotter-container{
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+
+
+.footer-logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-logo img{
+    width: 50px;
+}
+
+.school-heading{
+    font-size: 28px;
+    line-height: 1.1;
+    margin: 0;
+    color: #fff;
+}
+
+.heading-description{
+    margin-top: 20px;
+    max-width: 360px;
+    line-height: 1.6;
+    font-size: 15px;
+    color: #eaf6ff;
+}
+
+footer h3{
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.footer-about ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-about ul li{
+    margin-bottom: 12px;
+}
+
+.footer-about ul li a{
+    text-decoration: none;
+    color: #eaf6ff;
+    font-size: 15px;
+}
+
+footer a img{
+    width: 36px;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+
+.keep-touch a img{
+    width: 36px;
+    margin-right: 12px;
+}
+
 
 
 
@@ -463,4 +544,13 @@ background: linear-gradient(
     margin-left: 50px;
     border-radius: 12px;
 }
+
+.fotter-container{
+    grid-template-columns: 1fr;
+    
+}
+footer{
+    margin-left: .1px;
+}
+
 }
